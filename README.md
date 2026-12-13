@@ -68,5 +68,7 @@ disguise variations (through text prompts generic as well as custom prompts) for
 model parameters, slide through different tabs and verify the detected image efficiently. The UI is
 designed for ease of use, enabling users to access all functionalities with minimal effort.
 
+# Demo 
 
+https://github.com/user-attachments/assets/72660449-2712-4226-95ee-511b9b4ed77d
 
