@@ -10,6 +10,11 @@ or even immigration cameras. This system aims to assist law enforcement agencies
 suspects more effectively and bridging the gap between traditional sketch-based identification and
 modern technological advancements.
 
+![Sample Sketch-Face Output: ](output/sample_0.png)
+
+![Sample Disguised-Face Output: ](output/rough_sketch.png)
+
+
 # Functional Requireements / Modules
 
 1. Web Scraping Module
