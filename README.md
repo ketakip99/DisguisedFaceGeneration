@@ -10,15 +10,11 @@ or even immigration cameras. This system aims to assist law enforcement agencies
 suspects more effectively and bridging the gap between traditional sketch-based identification and
 modern technological advancements.
 
-<p>
-  <strong>Sample Sketch-Face Output:</strong><br>
-  <img src="output/sample_0.png" alt="Sample Sketch-Face Output" width="300">
-</p>
 
-<p>
-  <strong>Sample Disguised-Face Output:</strong><br>
-  <img src="output/rough_sketch.png" alt="Sample Disguised-Face Output" width="300">
-</p>
+| Sample Sketch-Face Output | Sample Disguised-Face Output |
+| :---: | :---: |
+| <img src="output/sample_0.png" alt="Sample Sketch-Face Output" width="300"> | <img src="output/rough_sketch.png" alt="Sample Disguised-Face Output" width="300"> |
+
 
 
 # Functional Requireements / Modules
