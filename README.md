@@ -11,10 +11,10 @@ suspects more effectively and bridging the gap between traditional sketch-based 
 modern technological advancements.
 
 
+
 | Sample Sketch-Face Output | Sample Disguised-Face Output |
 | :---: | :---: |
-| <img src="output/sample_0.png" alt="Sample Sketch-Face Output" width="300"> | <img src="output/rough_sketch.png" alt="Sample Disguised-Face Output" width="300"> |
-
+| <img src="output/sample_0.png" alt="Sample Sketch-Face Output" width="420"> | <img src="output/rough_sketch.png" alt="Sample Disguised-Face Output" width="420"> |
 
 
 # Functional Requireements / Modules
