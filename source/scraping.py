@@ -1,7 +1,7 @@
 import requests
 
 for i in range(15000, 20000):
-    URL = "http://bts.barc.gov.in/EmpPhoto/" + str(i) + ".jpg"
+    URL = "<insert database url>" + str(i) + ".jpg"
    
     response = requests.get(URL)
     
