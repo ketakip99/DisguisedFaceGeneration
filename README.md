@@ -1,5 +1,5 @@
 # Generation of Photo-realistic Disguised Faces from Sketches using GANs and Stable Diffusion
-
+Paper Link: https://link.springer.com/chapter/10.1007/978-3-032-27754-1_35
 
 # Project Scope
 The scope of this project is to design and develop an AI-powered system that can generate
